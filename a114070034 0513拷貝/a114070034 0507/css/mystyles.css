@@ -1,0 +1,63 @@
+.eileencenter{
+    text-align: center;
+    color:brown;
+    background-color: bisque;
+}
+.nacl{
+    text-align: center;
+    color:brown;
+    background-color: bisque;
+    border: 2px solid pink;
+    padding: 50px;
+    border-radius: 20px 20px 20px 20px;
+    margin: 70px auto;
+    width: 80%;
+    height: 100px;
+    overflow: auto;
+}
+.nacl1{
+    text-align: center;
+}
+.nacl2{
+   text-align: center; 
+}
+a.mylink{
+    color: chocolate;
+    padding: 30px;
+    border-radius: 40px;
+    background-color: blanchedalmond;
+}
+a.mylink:hover{
+    background-color: blue;
+    color: antiquewhite;
+}
+a.mylink2{
+    color: chocolate;
+    padding: 30px;
+    border-radius: 40px;
+    background-color: blanchedalmond;
+}
+a.mylink2:hover{
+    background-color: blue;
+    color: antiquewhite;
+}
+.bold{
+    font-size: 20px;
+    font-weight: 800;
+}
+.gogogo{
+    font-size: 50px;
+    text-align: center;
+}
+section#about{
+    background-color: rgb(195, 235, 251);
+    background-image: url("../assets/img/bg.jpg");
+    background-repeat:no-repeat ;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+section#about h1{
+    color: rgb(217, 226, 250);
+}
